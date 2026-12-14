@@ -46,7 +46,11 @@ dp.expect_or_fail
 <img width="1909" height="1080" alt="image" src="https://github.com/user-attachments/assets/ece685c9-83d8-4b7b-a64e-2dd57a3a4981" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/749939c1-2554-4315-a737-fd8f2bbb5479" />
 Live Streaming staging tables in catalog
+<img width="1920" height="1073" alt="image" src="https://github.com/user-attachments/assets/aa564dc8-d8b8-4357-b2f4-7952c813177a" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/074a3843-6b93-4477-82a3-4d416bd1fb22" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/47e07d3c-6b51-4ab7-a105-3b4371956387" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3069de56-d752-4bdf-8443-a0445120f41c" />
+<img width="1920" height="1064" alt="image" src="https://github.com/user-attachments/assets/9975e9f0-2abf-485b-ba28-e4b51ab5dc78" />
 
 
 
